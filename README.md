@@ -1,0 +1,1 @@
+Requires ffmpeg in default location: C:\ffmpeg\bin\ffmpeg.exe
